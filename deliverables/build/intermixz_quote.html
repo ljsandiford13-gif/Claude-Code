@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quote for Intermixz Sheraton</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,340;1,9..144,300;1,9..144,340&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{
+  --deep:#04202E;--shallow:#0B3B4F;--foam:#EAF7FA;--foam2:#DCEFF3;--aqua:#2DD4BF;--teal:#0F766E;--coral:#FF7A5C;
+  --ink:#062A38;--ink2:rgba(6,42,56,.72);--line:rgba(6,42,56,.16);
+  --fd:"Fraunces",Georgia,serif;--fs:"Manrope",system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--foam);color:var(--ink);font-family:var(--fs);font-size:9.6pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto}
+.pad{padding:0 18mm}
+.mono{font-family:var(--fm);text-transform:uppercase;letter-spacing:.22em;font-size:7pt}
+.chrome{display:flex;justify-content:space-between;align-items:center;padding-top:10mm}
+.chrome .l{display:flex;align-items:center;gap:10px}
+.rule{display:inline-block;width:22mm;height:2px;background:var(--aqua)}
+
+/* page one hero */
+.hero{background:var(--deep);color:var(--foam);padding-bottom:8mm;
+  background-image:radial-gradient(120% 90% at 85% 0%,#0B3B4F 0%,#04202E 62%)}
+.hero .chrome{color:rgba(234,247,250,.66)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-top:9mm}
+.sign{font-family:var(--fd);font-weight:340;font-size:20pt;line-height:.9;letter-spacing:-.02em}
+.sign i{color:var(--aqua);font-style:italic}
+.meta{display:grid;grid-template-columns:auto auto;gap:5px 16px;font-size:8.6pt;text-align:left}
+.meta dt{font-family:var(--fm);font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:rgba(234,247,250,.66);padding-top:2px}
+.meta dd{color:var(--foam)}
+h1{font-family:var(--fd);font-weight:300;font-size:28pt;line-height:.98;letter-spacing:-.02em;margin-top:9mm;max-width:150mm}
+h1 i{color:var(--aqua)}
+.lede{margin-top:4mm;max-width:132mm;color:rgba(234,247,250,.8);font-size:10pt;line-height:1.55}
+.for{margin-top:6mm;padding-top:4mm;border-top:1px solid rgba(45,212,191,.22);display:flex;gap:14mm;font-size:8.6pt;color:rgba(234,247,250,.8)}
+.for b{display:block;font-family:var(--fm);font-weight:400;font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);margin-bottom:3px}
+
+/* sections */
+.sec{margin-top:6.5mm}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:4mm}
+.num{font-family:var(--fm);font-size:9pt;color:var(--teal)}
+h2{font-family:var(--fd);font-weight:340;font-size:16pt;letter-spacing:-.01em;line-height:1.1}
+h2 i{color:var(--teal)}
+table{width:100%;border-collapse:collapse}
+th{white-space:nowrap;font-family:var(--fm);font-weight:400;font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);text-align:left;padding:0 0 2.5mm;border-bottom:1px solid var(--line)}
+th.r,td.r{text-align:right}
+td{padding:2.3mm 0;border-bottom:1px solid var(--line);vertical-align:top}
+td .t{font-weight:600;font-size:9.8pt;display:block}
+td .d{color:var(--ink2);font-size:8.6pt;display:block;margin-top:1px;max-width:118mm}
+td.r{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:9.8pt;padding-left:8mm}
+.tot td{border-bottom:0;padding:1.6mm 0}
+.tot .lab{color:var(--ink2)}
+.strike{text-decoration:line-through;text-decoration-thickness:1px;color:var(--ink2)}
+.offer{margin-top:3mm;background:var(--coral);color:var(--deep);border-radius:4mm;padding:4.5mm 7mm;display:flex;justify-content:space-between;align-items:center;gap:8mm}
+.offer .k{font-family:var(--fm);font-size:7pt;letter-spacing:.22em;text-transform:uppercase}
+.offer .p{font-family:var(--fd);font-weight:340;font-size:30pt;line-height:1;letter-spacing:-.02em;margin-top:2mm}
+.offer .p small{font-family:var(--fm);font-size:8pt;letter-spacing:.14em;margin-right:6px;vertical-align:middle}
+.offer .n{font-size:8.8pt;max-width:72mm;text-align:right;line-height:1.45}
+.offer .n b{font-weight:600}
+
+.foot{margin-top:auto;padding-bottom:8mm;display:flex;justify-content:space-between;color:var(--ink2);border-top:1px solid var(--line);padding-top:4mm}
+
+/* page two */
+.p2 .chrome{color:var(--ink2)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10mm}
+.card{background:var(--foam2);border-radius:4mm;padding:4.5mm 6mm}
+.card .big{font-family:var(--fd);font-weight:340;font-size:20pt;letter-spacing:-.02em;line-height:1}
+.card .big small{font-family:var(--fs);font-size:9pt;color:var(--ink2);letter-spacing:0;margin-left:4px}
+ul.ticks{list-style:none;margin-top:2.5mm;display:grid;gap:1.3mm}
+ul.ticks li{padding-left:5mm;position:relative;font-size:9pt}
+ul.ticks li:before{content:"";position:absolute;left:0;top:.55em;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--aqua)}
+.terms p{font-size:9pt;margin-bottom:1.6mm;max-width:174mm}
+.terms p b{font-weight:600}
+ol.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+ol.steps li{counter-increment:s;font-size:8.8pt;border-top:2px solid var(--aqua);padding-top:3mm}
+ol.steps li:before{content:"0" counter(s);display:block;font-family:var(--fm);font-size:8pt;color:var(--teal);margin-bottom:1.5mm}
+.sign-box{display:grid;grid-template-columns:1.3fr 1.3fr 1fr;gap:8mm;margin-top:2mm}
+.sign-box div{border-bottom:1px solid var(--ink);height:9mm}
+.p2 .sec{margin-top:4.5mm}
+.p2 td{padding:1.8mm 0}
+.p2 td.r,.p2 th.r{padding-left:9mm}
+.sign-box span{display:block;font-family:var(--fm);font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-top:1.8mm}
+.band{margin-top:auto;background:var(--deep);color:var(--foam);padding:6mm 18mm 7mm;display:flex;justify-content:space-between;align-items:flex-end}
+.band .c{display:grid;gap:1.5mm;font-size:9pt;text-align:right}
+.band .c b{font-family:var(--fm);font-weight:400;font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua)}
+</style>
+</head>
+<body>
+
+<!-- PAGE ONE -->
+<section class="page">
+  <div class="hero">
+    <div class="pad">
+      <div class="chrome"><span class="l"><span class="rule"></span><span class="mono">Website quote</span></span><span class="mono">01 / 02</span></div>
+      <div class="top">
+        <div class="sign">Sandiford<br><i>Digital.</i></div>
+        <dl class="meta">
+          <dt>Date</dt><dd>17 December 2026</dd>
+          <dt>Reference</dt><dd>SD Intermixz 1226</dd>
+          <dt>Offer ends</dt><dd>15 January 2027</dd>
+        </dl>
+      </div>
+      <h1>Your customers already shop with you on Instagram. <i>Now give them a website.</i></h1>
+      <p class="lede">A site designed around Intermixz, with your range online, customer accounts and invoices that go out from your own system. Built in two phases so the shop side is live first.</p>
+      <div class="for">
+        <div><b>Prepared for</b>Intermixz Sheraton<br>Sheraton Mall, Sargeant Village<br>Christ Church, Barbados</div>
+        <div><b>Contact</b>1 (246) 622 1887<br>1 (246) 233 1887</div>
+        <div><b>Plan</b>Platform<br>Six pages, custom design</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pad">
+    <div class="sec">
+      <div class="sec-h"><span class="num">01</span><h2>What we build</h2></div>
+      <table>
+        <thead><tr><th>Item</th><th class="r">Regular price</th></tr></thead>
+        <tbody>
+          <tr><td><span class="t">Website designed around Intermixz</span><span class="d">Custom design, up to six pages, built for phones first. Your own admin area to change photos, prices and hours. Business email on your domain. You send the words.</span></td><td class="r">$6,000</td></tr>
+          <tr><td><span class="t">Product catalogue</span><span class="d">Items with photos, prices, sizes and colours. Sold out marking, New In and Sale sections. Customers order or ask about an item on WhatsApp.</span></td><td class="r">$1,500</td></tr>
+          <tr><td><span class="t">Customer accounts</span><span class="d">Sign up and sign in, order and request history, saved favourites, password reset.</span></td><td class="r">$2,500</td></tr>
+          <tr><td><span class="t">Quotes and invoices inside the site</span><span class="d">Create an invoice from an order, send it by email or WhatsApp, keep a PDF copy, mark it paid and issue a receipt.</span></td><td class="r">$2,500</td></tr>
+        </tbody>
+      </table>
+      <table class="tot">
+        <tr><td class="lab">Regular price</td><td class="r strike">BBD $12,500</td></tr>
+        <tr><td class="lab">Launch offer, until 15 January 2027</td><td class="r">less $2,501</td></tr>
+      </table>
+      <div class="offer">
+        <div><div class="k">Your price</div><div class="p"><small>BBD</small>$9,999</div></div>
+        <div class="n">Accept this quote and pay the Phase 1 deposit by <b>15 January 2027</b>. From 16 January the full price of <b>$12,500</b> applies.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pad foot"><span class="mono">sandiford-digital.com</span><span class="mono">Prices in Barbados dollars</span></div>
+</section>
+
+<!-- PAGE TWO -->
+<section class="page p2">
+  <div class="pad">
+    <div class="chrome"><span class="l"><span class="rule"></span><span class="mono">Website quote</span></span><span class="mono">02 / 02</span></div>
+
+    <div class="sec" style="margin-top:7mm">
+      <div class="sec-h"><span class="num">02</span><h2>How it is built and paid</h2></div>
+      <table>
+        <thead><tr><th>Phase</th><th>Timing</th><th class="r">Offer price</th><th class="r">Regular</th></tr></thead>
+        <tbody>
+          <tr><td><span class="t">Phase 1. Website and catalogue</span><span class="d">Design, six pages, admin area, business email, product catalogue. $3,000 to start, $2,999 at launch.</span></td><td style="font-size:8.8pt;padding-right:4mm">Four to six weeks</td><td class="r">$5,999</td><td class="r strike">$7,500</td></tr>
+          <tr><td><span class="t">Phase 2. Accounts and invoicing</span><span class="d">Customer accounts, quotes and invoices. $2,000 to start, $2,000 at launch.</span></td><td style="font-size:8.8pt;padding-right:4mm">About four weeks after Phase 1</td><td class="r">$4,000</td><td class="r strike">$5,000</td></tr>
+          <tr><td><span class="t">Total</span></td><td></td><td class="r"><b>$9,999</b></td><td class="r strike">$12,500</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sec cols">
+      <div>
+        <div class="sec-h"><span class="num">03</span><h2>Care plan</h2></div>
+        <div class="card">
+          <div class="big">$400<small>a month, twelve month term</small></div>
+          <ul class="ticks">
+            <li>Hosting and your domain, registered in your name</li>
+            <li>Security updates</li>
+            <li>Daily backups of customer and order data</li>
+            <li>Small changes when you need them</li>
+            <li>A monthly report on your visitors</li>
+          </ul>
+          <p style="font-size:8.4pt;color:var(--ink2);margin-top:2mm">Starts when Phase 1 goes live.</p>
+        </div>
+      </div>
+      <div>
+        <div class="sec-h"><span class="num">04</span><h2>In every site</h2></div>
+        <ul class="ticks" style="margin-top:0">
+          <li>WhatsApp and call buttons</li>
+          <li>A contact form</li>
+          <li>Google setup, so customers can find you</li>
+          <li>Google Business Profile set up</li>
+        </ul>
+        <p class="mono" style="margin-top:5mm;color:var(--ink2)">Quoted on request</p>
+        <ul class="ticks">
+          <li>Online card payments</li>
+          <li>Loading your product range for you</li>
+          <li>Product photography</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sec terms">
+      <div class="sec-h"><span class="num">05</span><h2>The offer, <i>in plain terms</i></h2></div>
+      <p><b>$9,999 until 15 January 2027.</b> The offer price holds when you accept this quote and pay the Phase 1 deposit of $3,000 on or before 15 January 2027. It applies to the build, not the care plan.</p>
+      <p><b>Full price after that.</b> From 16 January 2027 the build is $12,500, paid as $3,750 and $3,750 for Phase 1, then $2,500 and $2,500 for Phase 2.</p>
+      <p><b>What stays fixed.</b> The scope above, the two phase timeline and the care plan at $400 a month. Anything new is quoted before we start it.</p>
+    </div>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">06</span><h2>What happens next</h2></div>
+      <ol class="steps">
+        <li>Message us on WhatsApp to say yes.</li>
+        <li>A short call to confirm pages, products and timing.</li>
+        <li>Pay the Phase 1 deposit by 15 January.</li>
+        <li>We start the design. Phase 1 goes live in four to six weeks.</li>
+      </ol>
+    </div>
+
+    <div class="sec">
+      <p class="mono" style="color:var(--ink2)">Accepted for Intermixz Sheraton</p>
+      <div class="sign-box">
+        <div></div><div></div><div></div>
+      </div>
+      <div class="sign-box" style="margin-top:0">
+        <span>Name</span><span>Signature</span><span>Date</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="sign" style="font-size:17pt">Sandiford<br><i>Digital.</i></div>
+    <div class="c">
+      <span><b>WhatsApp</b>&nbsp;&nbsp;+1 (246) 832 3213</span>
+      <span><b>Email</b>&nbsp;&nbsp;leigh@sandiford-digital.com</span>
+      <span><b>Web</b>&nbsp;&nbsp;sandiford-digital.com</span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
